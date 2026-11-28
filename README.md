@@ -3,7 +3,7 @@ This crop growth model simulates contrasting water-use strategies in quinoa unde
 
 The model is based on the principles of LINTUL (Light INTerception and UtiLisation) and includes soil water and salt balances. The simulations explore how the benefits of water-saving and water-spending strategies depend on the growing environment.
 
-The model accompanies the General Discussion of the PhD thesis Drought and salinity responses of quinoa:a search for genes and trait that matter, Wageningen University & Research.
+The model is used the General Discussion of the PhD thesis Drought and salinity responses of quinoa:a search for genes and trait that matter, Wageningen University & Research. We have used the model to simulate the impact of rainfall and soil salinity on grain dry matter yield when crops either transpire more water (water-spendig) or are more conservative in water-user (water-saving). The results are described in the thesis that will likely be published in ~2028.
 
 # Model script
 
@@ -29,4 +29,4 @@ The simulations are intended to explore the trade-offs between contrasting water
 
 # Citation
 
-The citation and DOI will be added upon publication of the associated thesis.
+The citation and DOI will be added upon publication of the thesis.
